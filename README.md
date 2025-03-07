@@ -4,8 +4,6 @@ language:
 - en
 base_model:
 - HuggingFaceTB/SmolVLM-256M-Instruct
-- HuggingFaceTB/SmolLM2-135M-Instruct
-- google/siglip-base-patch16-512
 tags:
 - SmolVLM
 - Int8
