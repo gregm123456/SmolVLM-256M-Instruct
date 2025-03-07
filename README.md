@@ -53,7 +53,6 @@ Download all files from this repository to the device
 ```
 root@ax650:/mnt/qtang/llm-test/smolvlm-256m # tree -L 1
 .
-├── images -> ../../images/
 ├── main
 ├── post_config.json
 ├── run_smolvlm_ax630c.sh
