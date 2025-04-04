@@ -18,14 +18,14 @@ This version of SmolVLM-256M-Instruct has been converted to run on the Axera NPU
 
 This model has been optimized with the following LoRA: 
 
-Compatible with Pulsar2 version: 3.3
+Compatible with Pulsar2 version: 3.4-temp
 
 ## Convert tools links:
 
 For those who are interested in model conversion, you can try to export axmodel through the original repo : 
 https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct
 
-[Pulsar2 Link, How to Convert LLM from Huggingface to axmodel](https://pulsar2-docs.readthedocs.io/en/latest/appendix/build_llm.html) 
+[How to Convert LLM from Huggingface to axmodel](https://github.com/AXERA-TECH/SmolVLM-256M-Instruct.axera) 
 
 [AXera NPU HOST LLM Runtime](https://github.com/techshoww/ax-llm) 
 
